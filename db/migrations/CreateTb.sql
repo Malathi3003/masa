@@ -1,0 +1,9 @@
+-- +migrate Up
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    dob DATE NOT NULL
+);
+
+-- +migrate Down
+DROP TABLE IF EXISTS users;
